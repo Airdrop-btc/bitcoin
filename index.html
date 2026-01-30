@@ -1,0 +1,75 @@
+<meta charset="UTF-8">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Airdrop Exclusivo BTC –  Últimas Horas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto}
+    body{background:#0f1115;color:#fff}
+    .topo{background:#f2a900;text-align:center;padding:12px;font-weight:bold;color:#000}
+    .container{max-width:680px;margin:auto;padding:20px}
+    h1{color:#f2a900;margin-bottom:15px;font-size:28px}
+    h2{color:#ffd54f;margin:15px 0 10px}
+    p{line-height:1.6;margin-bottom:12px}
+    .cta{display:block;background:#f2a900;color:#000;padding:16px 24px;border-radius:8px;font-size:18px;font-weight:bold;text-align:center;text-decoration:none;margin:20px 0}
+    .cta:hover{filter:brightness(1.1)}
+    .timer{background:#1e1e1e;border:1px solid #f2a900;padding:15px;text-align:center;border-radius:6px}
+    #countdown{font-size:26px;color:#f2a900;font-weight:bold}
+    footer{text-align:center;font-size:12px;color:#aaa;margin-top:30px}
+  </style>
+</head>
+<body>
+  <div class="topo">?? BTC GRÁTIS – CLAIM ABERTO POR TEMPO LIMITADO</div>
+
+  <div class="container">
+    <h1>Receba até 0,08 BTC em segundos – Sem sorteio, sem pagamento</h1>
+
+    <div class="timer">
+      Janela encerra em: <span id="countdown">15:00</span>
+    </div>
+
+    <h2>Por que está rolando esse airdrop?</h2>
+    <p>Uma plataforma DeFi internacional precisa aumentar liquidez na rede Bitcoin (ERC-20) e está distribuindo <strong>frações de BTC gratuitas</strong> para os primeiros 50 mil endereços que reivindicarem.</p>
+
+    <h2>Quem pode participar?</h2>
+    <ul style="margin-left:20px">
+      <li>Ter carteira MetaMask, Trust ou TokenPocket ativa;</li>
+      <li>Acessar o link oficial abaixo <strong>antes do timer zerar</strong>;</li>
+      <li>Custódia zero: você mantém 100% do valor.</li>
+    </ul>
+
+    <h2>Passo a passo em 30 segundos</h2>
+    <ol style="margin-left:20px">
+      <li>Clique no botão amarelo;</li>
+      <li>Conecte sua carteira (sem enviar fundos);</li>
+      <li>Confirme a reivindicação e aguarde a tx na blockchain;</li>
+      <li>Saldo cai na hora – converta ou guarde.</li>
+    </ol>
+
+    <a class="cta" href="https://airdrop-btc.github.io/crypto/" target="_blank">
+       ?? REIVINDICAR MEUS BTC AGORA
+    </a>
+
+    <p style="font-size:13px;color:#aaa">
+      *Disponível apenas via navegador da carteira. Taxa de gás pode ser necessária para retirada posterior.
+    </p>
+  </div>
+
+  <footer>
+    © 2026 AirdropRadar – Divulgação de oportunidades DeFi. Não é oferta de investimento.
+  </footer>
+
+  <script>
+    // Timer regressivo de 15 min (reseta a cada reload – mantém urgência)
+    let t=15*60,cd=document.getElementById('countdown');
+    setInterval(()=>{
+      let m=String(Math.floor(t/60)).padStart(2,0),
+          s=String(t%60).padStart(2,0);
+      cd.textContent=`${m}:${s}`;
+      if(t>0)t--;
+    },1000);
+</script>
+</body>
+</html>
